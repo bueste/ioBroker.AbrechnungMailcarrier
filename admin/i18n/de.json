@@ -29,7 +29,7 @@
     "journalStateId": "Tagesjournal (State)",
     "journalStateIdHelp": "State des solarlog-Adapters mit dem Tagesjournal (Standard solarlog.0.Database.dailyJournal). Pro Tag ein Eintrag mit den Tageswerten; der aktuelle Tag wird alle 15 Minuten vorläufig aktualisiert und nachts abgeschlossen.",
     "metersTable": "Einheiten (Wohnungen)",
-    "metersTableHelp": "Eine Zeile je Wohnung: der Name wie in der Abrechnung (z.B. WHG 1) und der Energie-State ihres Zählers.",
+    "metersTableHelp": "Eine Zeile je Zähler: der Name der Wohnung wie in der Abrechnung (z.B. WHG 1) und der Energie-State. Zeilen mit demselben Namen werden zusammengezählt.",
     "mode": "Art",
     "modeCounter": "Zählerstand (steigt laufend)",
     "modeDaily": "Tageswert (um Mitternacht auf 0)",

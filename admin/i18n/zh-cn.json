@@ -31,7 +31,7 @@
     "journalStateId": "期刊状态",
     "journalStateIdHelp": "保存每日日志的 Solarlog 适配器的状态（默认 Solarlog.0.Database.dailyJournal）。",
     "metersTable": "单位（公寓）",
-    "metersTableHelp": "每间公寓一行：账单中显示的名称（例如 WHG 1）及其电表的能源状态。",
+    "metersTableHelp": "每块电表一行：账单中显示的公寓名称（例如 WHG 1）和能耗状态。名称相同的行会相加。",
     "mode": "类型",
     "modeCounter": "计数器（连续上升）",
     "modeDaily": "日值（午夜重置）",

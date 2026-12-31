@@ -31,7 +31,7 @@
     "journalStateId": "Stan dziennika",
     "journalStateIdHelp": "Stan adaptera solarlog przechowującego dziennik dzienny (domyślny solarlog.0.Database.dailyJournal).",
     "metersTable": "Jednostki (apartamenty)",
-    "metersTableHelp": "Jeden wiersz na mieszkanie: nazwa widniejąca na rachunku (np. WHG 1) i stan energii licznika.",
+    "metersTableHelp": "Jeden wiersz na licznik: nazwa mieszkania jak na rachunku (np. WHG 1) i stan energii. Wiersze o tej samej nazwie są sumowane.",
     "mode": "Typ",
     "modeCounter": "Licznik (ciągle rośnie)",
     "modeDaily": "Wartość dnia (resetuje się o północy)",

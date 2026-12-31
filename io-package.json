@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "abrechnungmailcarrier",
-        "version": "0.3.8",
+        "version": "0.3.9",
         "news": {
+            "0.3.9": {
+                "en": "Source counters: several meters with the same apartment name are added up.",
+                "de": "Quelle Zähler: Mehrere Zähler mit demselben Wohnungsnamen werden zusammengezählt.",
+                "ru": "Источник «счётчики»: несколько счётчиков с одинаковым названием квартиры суммируются.",
+                "pt": "Fonte contadores: vários contadores com o mesmo nome de apartamento são somados.",
+                "nl": "Bron tellers: meerdere meters met dezelfde appartementsnaam worden opgeteld.",
+                "fr": "Source compteurs : plusieurs compteurs portant le même nom d’appartement sont additionnés.",
+                "it": "Sorgente contatori: più contatori con lo stesso nome di appartamento vengono sommati.",
+                "es": "Fuente contadores: varios contadores con el mismo nombre de apartamento se suman.",
+                "pl": "Źródło liczniki: kilka liczników o tej samej nazwie mieszkania jest sumowanych.",
+                "uk": "Джерело «лічильники»: кілька лічильників з однаковою назвою квартири підсумовуються.",
+                "zh-cn": "数据源“计数器”：公寓名称相同的多块电表会相加。"
+            },
             "0.3.8": {
                 "en": "Fix: an intervals row saved by an older version is no longer sent back to the web application.",
                 "de": "Korrektur: Eine von einer älteren Version gespeicherte Intervall-Zeile wird nicht mehr an die Webanwendung zurückgeschickt."

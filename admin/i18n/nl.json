@@ -31,7 +31,7 @@
     "journalStateId": "Journaal staat",
     "journalStateIdHelp": "Staat van de solarlog-adapter die het dagelijkse journaal bevat (standaard solarlog.0.Database.dailyJournal).",
     "metersTable": "Eenheden (appartementen)",
-    "metersTableHelp": "Eén rij per appartement: de naam zoals deze op de factuur staat (bijvoorbeeld WHG 1) en de energiestand van de meter.",
+    "metersTableHelp": "Eén rij per meter: de naam van het appartement zoals op de factuur (bijv. WHG 1) en de energiestatus. Rijen met dezelfde naam worden opgeteld.",
     "mode": "Type",
     "modeCounter": "Teller (loopt continu op)",
     "modeDaily": "Dagwaarde (reset om middernacht)",

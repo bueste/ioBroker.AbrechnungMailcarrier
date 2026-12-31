@@ -106,7 +106,32 @@ describe("closeDay", () => {
     });
 });
 
+describe("several meters of one apartment", () => {
+    const meters = [
+        { name: "WHG 1", stateId: "a", unit: "kWh", mode: "counter" },
+        { name: "WHG 1", stateId: "b", unit: "Wh", mode: "counter" },
+    ];
+    const snapshot = { date: "2026-10-23", values: { a: 100, b: 5 } };
+
+    it("sums them into one row", () => {
+        const r = closeDay({ date: "2026-10-24", config: config({ meters }), getState: states({ a: 104, b: 7000, "goodwe.0.today": 10 }), snapshot, nowMs: NOW });
+        expect(r.day.meters.map((m) => [m.meter, m.verbrauchKwh])).to.deep.equal([["WHG 1", 6]]);
+        expect(r.day.building.verbrauchKwh).to.equal(6);
+    });
+
+    it("builds no day if one of them has no value", () => {
+        const r = closeDay({ date: "2026-10-24", config: config({ meters }), getState: states({ a: 104, "goodwe.0.today": 10 }), snapshot, nowMs: NOW });
+        expect(r.day).to.equal(null);
+    });
+});
+
 describe("parseCounterConfig", () => {
+    it("accepts two states for one unit", () => {
+        const { config: c, errors } = parseCounterConfig({ meters: [{ name: "WHG 1", stateId: "a" }, { name: "WHG 1", stateId: "b" }] });
+        expect(errors).to.deep.equal([]);
+        expect(c.meters).to.have.length(2);
+    });
+
     it("takes the table rows and applies defaults", () => {
         const { config: c, errors } = parseCounterConfig({
             meters: [{ name: " WHG 1 ", stateId: "a.b", unit: "Wh", mode: "daily" }, { name: "", stateId: "" }, { name: "WHG 2", stateId: "c.d" }],
@@ -124,9 +149,9 @@ describe("parseCounterConfig", () => {
         expect(c.staleMinutes).to.equal(30);
     });
 
-    it("reports invalid and duplicate unit names", () => {
+    it("reports invalid names and a state used twice", () => {
         const { config: c, errors } = parseCounterConfig({
-            meters: [{ name: "<x>", stateId: "a.b" }, { name: "WHG 1", stateId: "c" }, { name: "WHG 1", stateId: "d" }, { name: "WHG 3", stateId: "" }],
+            meters: [{ name: "<x>", stateId: "a.b" }, { name: "WHG 1", stateId: "c" }, { name: "WHG 2", stateId: "c" }, { name: "WHG 3", stateId: "" }],
         });
         expect(errors).to.have.length(3);
         expect(c.meters.map((m) => m.name)).to.deep.equal(["WHG 1"]);

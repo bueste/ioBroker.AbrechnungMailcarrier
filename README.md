@@ -46,7 +46,8 @@ day stays `vorlaeufig` on the server and raises its alarm. The state to read is 
 For properties without a device that keeps the books itself, for example one Shelly energy meter per apartment
 and the inverter of a PV system (goodwe-sems, solinteg, ...). In the configuration you list
 
-- **Units**: name as it appears in the billing (`WHG 1`) and the energy state of its meter,
+- **Units**: name as it appears in the billing (`WHG 1`) and the energy state of its meter. An apartment with
+  several meters gets one row per meter with the same name; they are added up,
 - **Own production**: energy states of all inverters (summed),
 - **Feed-in** (optional): energy states of the feed-in meter.
 
@@ -216,6 +217,10 @@ npm run check             # type check
 ```
 
 ## Changelog
+
+### 0.3.9
+
+- source "counters": several meters with the same apartment name are added up
 
 ### 0.3.8
 

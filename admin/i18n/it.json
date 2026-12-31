@@ -31,7 +31,7 @@
     "journalStateId": "Stato del giornale",
     "journalStateIdHelp": "Stato dell'adattatore Solarlog che contiene il diario giornaliero (predefinito solarlog.0.Database.dailyJournal).",
     "metersTable": "Unità (appartamenti)",
-    "metersTableHelp": "Una riga per appartamento: il nome così come appare in fatturazione (es. WHG 1) e lo stato energetico del relativo contatore.",
+    "metersTableHelp": "Una riga per contatore: il nome dell’appartamento come appare in fattura (es. WHG 1) e lo stato dell’energia. Le righe con lo stesso nome vengono sommate.",
     "mode": "Tipo",
     "modeCounter": "Contatore (aumenta continuamente)",
     "modeDaily": "Valore del giorno (reimpostato a mezzanotte)",

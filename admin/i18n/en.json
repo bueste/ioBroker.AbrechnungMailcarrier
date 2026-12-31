@@ -29,7 +29,7 @@
     "journalStateId": "Daily journal (state)",
     "journalStateIdHelp": "State of the solarlog adapter with the daily journal (default solarlog.0.Database.dailyJournal). One entry per day with the daily values; the current day is updated provisionally every 15 minutes and closed at night.",
     "metersTable": "Units (apartments)",
-    "metersTableHelp": "One row per apartment: the name as it appears in the billing (e.g. WHG 1) and the energy state of its meter.",
+    "metersTableHelp": "One row per meter: the apartment name as it appears in the billing (e.g. WHG 1) and the energy state. Rows with the same name are added up.",
     "mode": "Type",
     "modeCounter": "Counter (rises continuously)",
     "modeDaily": "Day value (resets at midnight)",
